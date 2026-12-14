@@ -44,6 +44,7 @@ def load_pdfs():
     return documents
 
 
+"""
 if __name__ == "__main__":
 
     documents = load_pdfs()
@@ -57,3 +58,4 @@ if __name__ == "__main__":
             f"\nPage: {document['page']}"
             f"\nText preview: {document['text'][:200]}"
         )
+"""

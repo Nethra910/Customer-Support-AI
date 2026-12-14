@@ -33,7 +33,7 @@ def create_chunks(documents):
             })
     return all_chunks
 
-
+"""
 if __name__ == "__main__":
 
     from app.rag.ingest import load_pdfs
@@ -53,3 +53,5 @@ if __name__ == "__main__":
         print(f"Page: {chunk['page']}")
         print(f"Chunk ID: {chunk['chunk_id']}")
         print(f"Text: {chunk['text'][:200]}")
+"""
+

@@ -13,10 +13,12 @@ def generate_embeddings(texts):
     )
     return embeddings
 
+
 def generate_single_embedding(text):
     embedding = generate_embeddings([text])
     return embedding[0]
 
+"""
 
 if __name__ == "__main__":
     sample_texts = [
@@ -27,3 +29,4 @@ if __name__ == "__main__":
     # embeddings = generate_embeddings(sample_texts)
     embeddings = generate_single_embedding("Customers can return products within 30 days.")
     print("Embedding shape:", embeddings.shape)
+"""
